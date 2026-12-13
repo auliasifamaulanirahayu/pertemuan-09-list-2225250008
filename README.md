@@ -25,6 +25,45 @@ python3 praktik/uji_test_case.py
 ```
 (Di Windows gunakan `python`.)
 
+## Algoritma
+
+1. Simpan 10 nilai mahasiswa ke dalam sebuah list.
+2. Hitung statistik: total dengan `sum()`, rata-rata = total / `len()` (0 jika list kosong), nilai terkecil dengan `min()`, dan terbesar dengan `max()`.
+3. Saring nilai lulus: telusuri list dengan perulangan, masukkan nilai >= 60 ke list baru dengan `append()`.
+4. Tampilkan ringkasan statistik dan jumlah lulus/belum lulus.
+5. Peragakan operasi dasar list pada salinan data: akses indeks `[0]` dan `[-1]`, `append()`, `remove()`, lalu `sort()` naik dan turun.
+
+## Contoh Masukan
+
+`nilai = [78, 55, 90, 67, 60, 82, 45, 71, 88, 59]`
+
+## Contoh Keluaran
+
+```
+========================================
+ANALISIS NILAI MAHASISWA
+========================================
+Data         : [78, 55, 90, 67, 60, 82, 45, 71, 88, 59]
+Banyak data  : 10
+Total        : 695
+Rata-rata    : 69.50
+Minimum      : 45
+Maksimum     : 90
+Batas lulus  : 60
+Nilai lulus  : [78, 90, 67, 60, 82, 71, 88]
+Jumlah lulus : 7
+Belum lulus  : 3
+
+OPERASI DASAR LIST
+----------------------------------------
+Nilai pertama (indeks 0)  : 78
+Nilai terakhir (indeks -1): 59
+Setelah append(85)        : [78, 55, 90, 67, 60, 82, 45, 71, 88, 59, 85]
+Setelah remove(45)        : [78, 55, 90, 67, 60, 82, 71, 88, 59, 85]
+Setelah sort() naik       : [55, 59, 60, 67, 71, 78, 82, 85, 88, 90]
+Setelah sort() turun      : [90, 88, 85, 82, 78, 71, 67, 60, 59, 55]
+``` 
+
 ## Test Case
 | Data | Yang diperiksa | Harapan | Aktual | Status |
 |---|---|---|---|---|
@@ -36,8 +75,8 @@ python3 praktik/uji_test_case.py
 
 ## Refleksi
 - Yang saya pahami: indeks list dimulai dari 0, dan pada slicing `a[1:4]`
-  indeks 4 tidak ikut diambil. (Ganti dengan kalimat Anda sendiri.)
-- Kesalahan yang diperbaiki: ... (isi dengan pengalaman Anda sendiri.)
+  indeks 4 tidak ikut diambil. 
+- saya sempat lupa bahwa remove() menghapus berdasarkan nilai, bukan indeks, jadi saya memakai pop() untuk menghapus berdasarkan indeks.
 
 ## Sumber dan Bantuan
 Dokumentasi Python 3, bahan ajar Pertemuan 09, dan bantuan AI (Claude) untuk
