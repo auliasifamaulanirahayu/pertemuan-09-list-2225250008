@@ -35,7 +35,22 @@ def tampilkan_ringkasan(data, batas=60):
     print(f"Jumlah lulus : {len(lulus)}")
     print(f"Belum lulus  : {len(data) - len(lulus)}")
 
-
+def operasi_dasar_list(data):
+    """Memperagakan indeks, append, remove, dan sort pada salinan list."""
+    salinan = data.copy()          # data asli tidak berubah
+    print("\nOPERASI DASAR LIST")
+    print("-" * 40)
+    print(f"Nilai pertama (indeks 0)  : {salinan[0]}")
+    print(f"Nilai terakhir (indeks -1): {salinan[-1]}")
+    salinan.append(85)
+    print(f"Setelah append(85)        : {salinan}")
+    salinan.remove(45)
+    print(f"Setelah remove(45)        : {salinan}")
+    salinan.sort()
+    print(f"Setelah sort() naik       : {salinan}")
+    salinan.sort(reverse=True)
+    print(f"Setelah sort() turun      : {salinan}")
 if __name__ == "__main__":
     nilai = [78, 55, 90, 67, 60, 82, 45, 71, 88, 59]
     tampilkan_ringkasan(nilai)
+    operasi_dasar_list(nilai) 
